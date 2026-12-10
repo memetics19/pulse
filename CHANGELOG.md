@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.0](https://github.com/memetics19/pulse/compare/v3.1.0...v3.2.0) (2026-12-10)
+
+
+### Features
+
+* **status-page:** lead with incidents, name the site, and explain every bar ([#114](https://github.com/memetics19/pulse/issues/114)) ([41f57d8](https://github.com/memetics19/pulse/commit/41f57d873bbb33f3683aab395b7ab1b1b731bfa7))
+
 ## [3.1.0](https://github.com/memetics19/pulse/compare/v3.0.1...v3.1.0) (2026-11-03)
 
 
